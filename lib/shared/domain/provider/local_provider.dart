@@ -1,0 +1,5 @@
+import 'package:cep_app/shared/data/local/local_service/erros/shared_preferences_service.dart';
+import 'package:cep_app/shared/data/local/local_service/local_service.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+final localProvider = Provider<LocalService>((ref) => SharedPreferencesService());
